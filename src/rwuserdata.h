@@ -59,6 +59,7 @@ struct UserDataArray
 	static int32 textureFindIndex(Texture *t, const char *name);
 };
 
+//
 struct UserDataExtension
 {
 	int32 numArrays;
